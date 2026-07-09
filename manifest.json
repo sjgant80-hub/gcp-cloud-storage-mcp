@@ -1,0 +1,7 @@
+{
+  "name": "gcp-cloud-storage-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for GCP Cloud Storage",
+  "tools": [],
+  "resources": []
+}
